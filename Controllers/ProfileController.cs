@@ -1,5 +1,6 @@
 using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
+using MVC.Models;
 
 namespace MVC.ProfileControllers;
 
@@ -11,7 +12,9 @@ public class ProfileController : Controller
         Name = "Angel Nicole S. Camara",
         School = "Polytechnic University of the Philippines - Sta. Mesa, Manila",
         Program = "Bachelor of Science in Computer Science",
-        Address = "Quezon City"
+        Address = "San Juan City",
+        
+        Skills = new string[] {"Canva", "Git/GitHub", "C", "C#"},
         };
 
         return View(profile);
@@ -20,15 +23,6 @@ public class ProfileController : Controller
      [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
     public IActionResult Error()
     {
-        return View(new MVC_Project.Models.ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
+        return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
     }
-}
-
-public class ProfileModel
-{
-    public string Name { get; set; } = string.Empty;
-    public string School { get; set; } = string.Empty;
-    public string Program { get; set; } = string.Empty;
-    public string Address { get; set; } = string.Empty;
-    public string[] Skills { get; set; } = Array.Empty<string>();
 }
