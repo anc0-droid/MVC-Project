@@ -29,33 +29,3 @@ body {
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
   text-align: start;
 }
-
-.label {
-  font-size: 20px;
-  font-weight: bold;
-}
-
-.value {
-  font-size: 16px;
-  padding: 3px;
-}
-
-.grid-container {
-  display: grid;
-  grid-template-columns: 1fr 1fr 4fr;
-}
-
-.left {
-  padding: 20px;
-  text-align: right;
-}
-
-.right {
-  padding: 20px;
-}
-
-.profile {
-  height: 180px;
-  width: 180px;
-  border-radius: 50%;
-}
