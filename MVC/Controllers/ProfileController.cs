@@ -10,8 +10,9 @@ public class ProfileController : Controller
     {
         ProfileModel profile = new ProfileModel(){
         Name = "Jessielyn Duhac Puli",
-        School = "Polytechnic University of the Philippines - Sta. Mesa, Manila",
+        School = "PUP - Sta. Mesa, Manila",
         Program = "Bachelor of Science in Computer Science",
+        Birthday = "January 15, 2006",
         Address = "San Juan City",
         
         Skills = new string[] {"Canva", "Git/GitHub", "C", "C#"},
