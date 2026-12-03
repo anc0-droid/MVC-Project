@@ -9,7 +9,7 @@ public class ProfileController : Controller
     public IActionResult Index()
     {
         ProfileModel profile = new ProfileModel(){
-        Name = "Angel Nicole S. Camara",
+        Name = "Angel Nicole Sanglay Camara",
         School = "Polytechnic University of the Philippines - Sta. Mesa, Manila",
         Program = "Bachelor of Science in Computer Science",
         Address = "San Juan City",

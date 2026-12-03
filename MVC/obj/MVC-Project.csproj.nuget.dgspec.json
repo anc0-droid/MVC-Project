@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Nicole\\Downloads\\MVC-Project\\MVC-Project.csproj": {}
+    "c:\\Users\\Nicole\\Downloads\\MVC-Project\\MVC\\MVC-Project.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Nicole\\Downloads\\MVC-Project\\MVC-Project.csproj": {
+    "c:\\Users\\Nicole\\Downloads\\MVC-Project\\MVC\\MVC-Project.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Nicole\\Downloads\\MVC-Project\\MVC-Project.csproj",
+        "projectUniqueName": "c:\\Users\\Nicole\\Downloads\\MVC-Project\\MVC\\MVC-Project.csproj",
         "projectName": "MVC-Project",
-        "projectPath": "C:\\Users\\Nicole\\Downloads\\MVC-Project\\MVC-Project.csproj",
+        "projectPath": "c:\\Users\\Nicole\\Downloads\\MVC-Project\\MVC\\MVC-Project.csproj",
         "packagesPath": "C:\\Users\\Nicole\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Nicole\\Downloads\\MVC-Project\\obj\\",
+        "outputPath": "c:\\Users\\Nicole\\Downloads\\MVC-Project\\MVC\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Nicole\\AppData\\Roaming\\NuGet\\NuGet.Config"
